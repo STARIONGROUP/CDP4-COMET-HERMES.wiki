@@ -1,7 +1,7 @@
 # Automatic Deployment
 
 The CDP4-COMET-HERMES application is automatically deployed to https://hermes.mbsehub.org/ using a [Github action](https://github.com/RHEAGROUP/CDP4-COMET-HERMES/actions/workflows/publish-docker-container.yml). The following steps are part of this automation:
-  - upon pushing a Tag to remote that follows the following pattern `web-x.y.z` the action is triggered
+  - upon pushing a Tag to remote that follows the following pattern `hermes-x.y.z` the action is triggered
   - a docker container is built and automaticaly pushed to https://hub.docker.com/r/rheagroup/cdp4-comet-hermes (tagged as `latest` and `hermes-x.y.z`)
   - a [webhook](https://github.com/adnanh/webhook) is installed on the target server that redeploys the container using the latest that from [docker-hub](https://hub.docker.com/r/rheagroup/cdp4-comet-hermes)
 
