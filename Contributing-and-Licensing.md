@@ -1,0 +1,3 @@
+Contributions to the code-base are welcome. However, before we can accept your contributions we ask any contributor to sign the Contributor License Agreement (CLA) and send this digitaly signed to s.gerene@rheagroup.com. You can find the CLA's in the CLA folder.
+
+The CDP4-COMET-HERMES is provided to the community under the APACHE 2.0 License. The CDP4-COMET-HERMES relies on open source and proprietary licensed components. See the license files for the details. The license can be found [here](LICENSE).
